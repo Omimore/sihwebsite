@@ -1,0 +1,501 @@
+Project_ID,Year,Month,Budget (₹ Cr),Project_Location,Tower_Type,Substation_Type,Geographic_Zone,Tax (%),Material,Historical_Demand (Units),Forecast_Demand (Units)
+P001,2022,9,169,Punjab,765kV,AIS,East,18,Steel Towers,40,38
+P002,2024,3,85,Tamil Nadu,765kV,AIS,West,14,Cables,121,117
+P003,2022,12,221,Assam,132kV,AIS,North-East,12,Steel Towers,45,45
+P004,2023,4,125,Tamil Nadu,765kV,AIS,South,14,Insulators,195,198
+P005,2024,1,230,West Bengal,765kV,AIS,South,12,Insulators,371,367
+P006,2024,5,92,Assam,400kV,AIS,East,12,Transformers,2,2
+P007,2024,12,212,Rajasthan,132kV,AIS,North-East,18,Transformers,3,3
+P008,2023,7,232,Maharashtra,400kV,AIS,North,18,Conductors,243,240
+P009,2023,2,120,Punjab,220kV,GIS,West,18,Cables,130,125
+P010,2023,11,105,Rajasthan,400kV,GIS,West,18,Insulators,114,111
+P011,2022,9,196,Punjab,400kV,AIS,West,18,Cables,250,265
+P012,2024,5,200,Uttar Pradesh,220kV,AIS,West,18,Steel Towers,71,78
+P013,2023,9,82,Uttar Pradesh,132kV,AIS,North-East,18,Transformers,1,1
+P014,2024,1,190,Maharashtra,220kV,AIS,South,18,Transformers,2,2
+P015,2023,6,116,Uttar Pradesh,220kV,AIS,East,18,Cables,87,82
+P016,2022,7,146,Kerala,400kV,AIS,North,14,Steel Towers,47,49
+P017,2024,9,154,Assam,132kV,AIS,North-East,12,Cables,113,108
+P018,2023,5,247,Tamil Nadu,132kV,AIS,West,14,Steel Towers,91,88
+P019,2023,12,201,Tamil Nadu,220kV,GIS,South,14,Conductors,203,214
+P020,2023,2,155,Rajasthan,400kV,GIS,West,18,Transformers,2,2
+P021,2024,8,127,Odisha,400kV,GIS,East,12,Conductors,140,134
+P022,2022,8,182,Assam,132kV,GIS,North-East,12,Conductors,113,117
+P023,2022,1,200,Odisha,220kV,AIS,North,12,Cables,160,160
+P024,2023,6,83,Punjab,400kV,GIS,East,18,Steel Towers,17,17
+P025,2022,7,174,Tamil Nadu,220kV,AIS,East,14,Transformers,2,2
+P026,2023,7,105,Punjab,400kV,AIS,South,18,Conductors,71,72
+P027,2023,6,178,Assam,220kV,GIS,East,12,Cables,117,114
+P028,2024,5,168,Tamil Nadu,220kV,GIS,West,14,Steel Towers,51,52
+P029,2024,8,208,Punjab,220kV,AIS,West,18,Insulators,270,286
+P030,2022,12,90,Odisha,132kV,GIS,North-East,12,Cables,95,98
+P031,2023,4,183,Uttar Pradesh,400kV,AIS,North,18,Conductors,114,125
+P032,2024,4,172,West Bengal,765kV,AIS,North,12,Cables,185,198
+P033,2023,11,147,Gujarat,765kV,GIS,South,18,Insulators,225,243
+P034,2023,6,141,West Bengal,765kV,AIS,North,12,Transformers,3,3
+P035,2022,3,205,Rajasthan,220kV,GIS,North-East,18,Conductors,263,269
+P036,2022,12,105,Maharashtra,400kV,GIS,West,18,Steel Towers,47,48
+P037,2024,4,122,Uttar Pradesh,400kV,GIS,South,18,Transformers,1,1
+P038,2022,4,170,Maharashtra,132kV,GIS,North,18,Cables,156,171
+P039,2022,5,148,Uttar Pradesh,220kV,AIS,South,18,Conductors,145,145
+P040,2023,7,231,Assam,220kV,AIS,North,12,Transformers,3,3
+P041,2022,11,147,Punjab,765kV,AIS,West,18,Steel Towers,44,44
+P042,2023,2,241,Kerala,765kV,GIS,West,14,Insulators,331,323
+P043,2022,7,201,Odisha,765kV,GIS,South,12,Transformers,4,3
+P044,2022,8,197,Kerala,132kV,GIS,East,14,Conductors,156,149
+P045,2023,7,86,Kerala,132kV,AIS,East,14,Cables,94,91
+P046,2023,6,95,Odisha,132kV,AIS,North,12,Transformers,1,0
+P047,2023,12,165,West Bengal,132kV,GIS,North-East,12,Cables,138,134
+P048,2022,2,248,Gujarat,765kV,AIS,East,18,Cables,276,284
+P049,2023,5,212,Maharashtra,765kV,AIS,West,18,Transformers,2,2
+P050,2023,2,108,Odisha,132kV,GIS,North,12,Insulators,62,62
+P051,2023,5,144,Rajasthan,400kV,AIS,North-East,18,Conductors,121,123
+P052,2022,6,208,Maharashtra,400kV,AIS,West,18,Cables,282,296
+P053,2022,9,126,Kerala,400kV,AIS,North-East,14,Conductors,77,80
+P054,2023,4,156,Kerala,400kV,GIS,East,14,Transformers,3,3
+P055,2023,4,214,Maharashtra,132kV,GIS,North-East,18,Conductors,170,162
+P056,2023,6,243,Rajasthan,132kV,AIS,East,18,Cables,155,157
+P057,2023,8,224,West Bengal,220kV,GIS,South,12,Steel Towers,56,53
+P058,2024,9,222,West Bengal,220kV,GIS,North-East,12,Cables,282,303
+P059,2023,8,229,Uttar Pradesh,400kV,GIS,North,18,Transformers,4,4
+P060,2024,12,175,Rajasthan,400kV,GIS,North-East,18,Steel Towers,40,41
+P061,2022,5,182,Assam,132kV,AIS,West,12,Steel Towers,45,45
+P062,2023,12,245,Rajasthan,132kV,GIS,East,18,Conductors,233,236
+P063,2024,2,202,Kerala,132kV,GIS,North-East,14,Transformers,2,2
+P064,2022,4,184,Kerala,132kV,AIS,East,14,Conductors,97,106
+P065,2024,7,184,Punjab,132kV,AIS,North-East,18,Transformers,2,2
+P066,2023,12,159,Uttar Pradesh,400kV,GIS,South,18,Steel Towers,70,76
+P067,2022,11,90,Assam,132kV,GIS,North,12,Conductors,95,101
+P068,2024,1,242,West Bengal,400kV,AIS,West,12,Insulators,261,264
+P069,2023,3,233,West Bengal,765kV,GIS,North-East,12,Cables,226,226
+P070,2022,4,91,Odisha,765kV,GIS,North,12,Transformers,1,1
+P071,2024,3,126,Assam,220kV,GIS,East,12,Steel Towers,50,54
+P072,2024,12,192,Assam,132kV,AIS,North-East,12,Cables,92,98
+P073,2022,7,185,Uttar Pradesh,765kV,AIS,North-East,18,Transformers,4,3
+P074,2022,5,213,Maharashtra,765kV,AIS,West,18,Conductors,188,203
+P075,2024,10,83,Tamil Nadu,765kV,AIS,East,14,Steel Towers,35,37
+P076,2022,6,244,Kerala,220kV,GIS,East,14,Transformers,4,4
+P077,2022,11,113,Odisha,132kV,AIS,North-East,12,Insulators,58,60
+P078,2022,2,90,Tamil Nadu,132kV,AIS,East,14,Steel Towers,18,18
+P079,2024,8,103,Gujarat,400kV,AIS,North-East,18,Insulators,134,136
+P080,2024,7,96,Tamil Nadu,132kV,AIS,East,14,Transformers,1,0
+P081,2023,12,225,Assam,400kV,AIS,East,12,Conductors,151,152
+P082,2024,1,117,Kerala,765kV,GIS,West,14,Cables,182,178
+P083,2024,9,194,Assam,220kV,AIS,North,12,Steel Towers,89,86
+P084,2023,8,123,Rajasthan,220kV,AIS,West,18,Cables,168,167
+P085,2023,9,236,Maharashtra,132kV,AIS,South,18,Cables,263,281
+P086,2023,6,158,Maharashtra,220kV,GIS,East,18,Cables,192,184
+P087,2024,7,128,Rajasthan,400kV,GIS,West,18,Insulators,154,150
+P088,2024,4,186,Kerala,132kV,GIS,North,14,Cables,162,164
+P089,2024,10,174,West Bengal,765kV,GIS,West,12,Conductors,187,181
+P090,2023,9,169,Kerala,765kV,AIS,North,14,Insulators,265,269
+P091,2024,11,122,Maharashtra,400kV,GIS,North-East,18,Transformers,1,1
+P092,2023,6,151,Kerala,765kV,GIS,North,14,Cables,225,216
+P093,2023,2,215,West Bengal,765kV,GIS,West,12,Insulators,329,335
+P094,2022,6,110,Tamil Nadu,132kV,AIS,East,14,Steel Towers,31,31
+P095,2024,2,101,Assam,765kV,AIS,North-East,12,Cables,136,149
+P096,2024,3,143,Gujarat,132kV,GIS,North,18,Steel Towers,38,36
+P097,2024,10,238,Punjab,220kV,GIS,West,18,Steel Towers,110,117
+P098,2023,4,227,Kerala,400kV,AIS,North-East,14,Insulators,277,299
+P099,2023,6,118,Tamil Nadu,132kV,GIS,West,14,Cables,61,65
+P100,2023,9,227,Tamil Nadu,400kV,AIS,East,14,Insulators,235,248
+P101,2023,11,178,Rajasthan,400kV,AIS,East,18,Steel Towers,54,55
+P102,2023,1,96,Kerala,220kV,GIS,South,14,Conductors,103,102
+P103,2023,5,181,Tamil Nadu,220kV,AIS,North,14,Transformers,4,4
+P104,2024,5,100,Kerala,132kV,AIS,East,14,Conductors,71,73
+P105,2022,3,150,Kerala,400kV,AIS,East,14,Insulators,108,113
+P106,2023,1,113,Rajasthan,132kV,GIS,East,18,Transformers,1,1
+P107,2022,5,124,Uttar Pradesh,400kV,AIS,East,18,Cables,161,171
+P108,2024,4,195,Assam,400kV,GIS,North-East,12,Conductors,123,118
+P109,2022,2,150,Assam,132kV,GIS,East,12,Conductors,132,136
+P110,2023,2,219,Maharashtra,132kV,GIS,West,18,Conductors,167,177
+P111,2024,12,181,Maharashtra,765kV,GIS,West,18,Insulators,287,305
+P112,2024,3,117,Gujarat,765kV,GIS,North-East,18,Insulators,145,155
+P113,2023,4,153,Rajasthan,132kV,AIS,West,18,Cables,147,147
+P114,2022,1,117,West Bengal,400kV,AIS,East,12,Conductors,80,76
+P115,2024,6,106,Tamil Nadu,220kV,AIS,North-East,14,Transformers,1,0
+P116,2023,7,178,Uttar Pradesh,220kV,GIS,South,18,Cables,165,167
+P117,2024,7,125,West Bengal,220kV,GIS,South,12,Conductors,145,145
+P118,2024,5,215,Assam,400kV,GIS,West,12,Transformers,4,4
+P119,2022,8,178,Gujarat,400kV,GIS,North,18,Steel Towers,57,54
+P120,2024,10,221,Tamil Nadu,400kV,AIS,North-East,14,Conductors,180,178
+P121,2022,11,210,Kerala,220kV,AIS,North,14,Conductors,189,207
+P122,2023,1,222,Odisha,220kV,AIS,North,12,Steel Towers,60,60
+P123,2023,7,214,Uttar Pradesh,132kV,AIS,North,18,Conductors,207,225
+P124,2024,12,179,Maharashtra,220kV,AIS,North,18,Cables,124,129
+P125,2024,10,119,West Bengal,132kV,GIS,East,12,Insulators,80,84
+P126,2023,12,104,Punjab,765kV,GIS,North,18,Cables,82,86
+P127,2022,1,119,Rajasthan,765kV,GIS,North,18,Transformers,2,1
+P128,2022,8,235,Uttar Pradesh,765kV,AIS,East,18,Transformers,6,6
+P129,2023,8,211,Gujarat,400kV,AIS,North,18,Cables,271,268
+P130,2023,10,133,Rajasthan,400kV,AIS,North,18,Cables,130,135
+P131,2022,11,187,Rajasthan,220kV,GIS,North-East,18,Insulators,142,145
+P132,2022,9,190,Tamil Nadu,220kV,GIS,East,14,Cables,118,119
+P133,2023,3,113,Odisha,132kV,AIS,West,12,Transformers,1,1
+P134,2023,3,249,Kerala,765kV,AIS,South,14,Cables,257,260
+P135,2024,3,181,Tamil Nadu,132kV,GIS,South,14,Steel Towers,54,56
+P136,2024,8,199,Assam,765kV,GIS,North-East,12,Transformers,4,4
+P137,2023,6,117,West Bengal,132kV,AIS,North,12,Insulators,68,65
+P138,2024,11,240,Kerala,220kV,GIS,East,14,Steel Towers,73,77
+P139,2022,5,226,West Bengal,765kV,GIS,North-East,12,Steel Towers,103,99
+P140,2023,5,240,Maharashtra,132kV,AIS,North-East,18,Conductors,209,215
+P141,2024,5,186,Kerala,132kV,GIS,North-East,14,Conductors,196,207
+P142,2024,6,115,Rajasthan,400kV,AIS,North,18,Insulators,144,139
+P143,2022,1,157,Assam,132kV,AIS,North-East,12,Insulators,133,129
+P144,2022,12,206,Maharashtra,220kV,AIS,South,18,Transformers,3,3
+P145,2024,5,103,Punjab,220kV,AIS,North-East,18,Conductors,137,131
+P146,2024,1,118,Assam,765kV,AIS,West,12,Steel Towers,61,61
+P147,2023,10,101,Punjab,400kV,GIS,West,18,Steel Towers,37,37
+P148,2022,3,144,Tamil Nadu,220kV,GIS,North,14,Steel Towers,35,38
+P149,2022,9,248,West Bengal,220kV,AIS,North,12,Cables,239,251
+P150,2024,10,225,Kerala,220kV,AIS,North-East,14,Insulators,252,255
+P151,2023,5,131,Assam,132kV,AIS,East,12,Transformers,1,1
+P152,2024,3,213,Gujarat,400kV,AIS,East,18,Insulators,183,191
+P153,2022,4,229,Gujarat,220kV,GIS,South,18,Transformers,4,4
+P154,2024,8,147,Tamil Nadu,132kV,AIS,North,14,Steel Towers,39,41
+P155,2022,4,134,West Bengal,132kV,AIS,East,12,Cables,108,114
+P156,2024,2,159,Uttar Pradesh,765kV,AIS,East,18,Cables,123,132
+P157,2022,10,205,Uttar Pradesh,220kV,GIS,South,18,Cables,181,173
+P158,2022,8,248,Assam,132kV,GIS,North-East,12,Transformers,4,3
+P159,2022,11,142,West Bengal,400kV,AIS,West,12,Cables,126,128
+P160,2024,4,111,Punjab,132kV,GIS,East,18,Transformers,2,1
+P161,2023,4,121,West Bengal,400kV,GIS,North-East,12,Conductors,73,77
+P162,2023,12,137,Assam,220kV,GIS,North-East,12,Insulators,145,144
+P163,2024,7,213,Odisha,400kV,GIS,North,12,Cables,277,269
+P164,2024,5,218,Kerala,132kV,GIS,West,14,Transformers,3,2
+P165,2024,2,245,Assam,765kV,AIS,South,12,Steel Towers,66,68
+P166,2024,2,231,Punjab,400kV,AIS,North,18,Cables,186,183
+P167,2022,1,124,West Bengal,765kV,GIS,South,12,Steel Towers,60,57
+P168,2024,3,123,Maharashtra,765kV,GIS,North-East,18,Transformers,3,2
+P169,2023,10,140,Maharashtra,132kV,GIS,East,18,Conductors,127,131
+P170,2023,8,113,Uttar Pradesh,220kV,AIS,West,18,Conductors,71,74
+P171,2022,9,114,Kerala,400kV,AIS,North,14,Transformers,2,1
+P172,2024,6,207,West Bengal,132kV,GIS,West,12,Insulators,120,118
+P173,2024,10,81,Maharashtra,400kV,AIS,North-East,18,Insulators,91,97
+P174,2024,11,112,West Bengal,132kV,AIS,North-East,12,Conductors,81,81
+P175,2024,6,137,Odisha,765kV,AIS,North-East,12,Cables,160,159
+P176,2023,9,222,Uttar Pradesh,765kV,GIS,North,18,Conductors,161,173
+P177,2023,1,210,Punjab,765kV,AIS,North,18,Steel Towers,75,79
+P178,2023,6,154,Punjab,220kV,GIS,North,18,Steel Towers,67,69
+P179,2023,11,110,Punjab,765kV,AIS,West,18,Insulators,132,132
+P180,2024,8,186,Uttar Pradesh,220kV,GIS,South,18,Transformers,3,2
+P181,2022,12,103,Rajasthan,220kV,GIS,West,18,Cables,142,156
+P182,2023,12,152,Gujarat,400kV,AIS,North,18,Transformers,1,1
+P183,2024,6,143,Kerala,220kV,AIS,North-East,14,Insulators,180,191
+P184,2022,11,134,Rajasthan,400kV,AIS,West,18,Transformers,1,1
+P185,2024,8,174,Maharashtra,220kV,AIS,North-East,18,Transformers,2,2
+P186,2024,8,199,West Bengal,132kV,GIS,West,12,Transformers,1,1
+P187,2023,4,114,Assam,400kV,GIS,South,12,Conductors,99,105
+P188,2022,6,161,West Bengal,400kV,AIS,South,12,Insulators,204,205
+P189,2024,4,116,Gujarat,765kV,AIS,West,18,Cables,110,119
+P190,2022,11,213,Rajasthan,765kV,AIS,South,18,Cables,354,374
+P191,2023,9,123,Tamil Nadu,220kV,AIS,East,14,Transformers,1,1
+P192,2024,3,140,Rajasthan,132kV,AIS,South,18,Steel Towers,48,51
+P193,2023,11,242,Maharashtra,132kV,GIS,North,18,Cables,247,264
+P194,2024,2,84,Punjab,765kV,AIS,East,18,Steel Towers,46,46
+P195,2024,6,190,Odisha,132kV,AIS,North-East,12,Cables,202,204
+P196,2022,11,243,West Bengal,132kV,GIS,North-East,12,Steel Towers,49,49
+P197,2023,6,114,Assam,132kV,AIS,North-East,12,Transformers,2,2
+P198,2024,1,133,Odisha,400kV,AIS,South,12,Transformers,1,0
+P199,2023,2,249,Odisha,765kV,GIS,North-East,12,Conductors,403,392
+P200,2023,4,188,Assam,220kV,GIS,South,12,Steel Towers,68,72
+P201,2024,8,130,Odisha,400kV,AIS,North,12,Transformers,1,1
+P202,2022,1,121,Assam,765kV,AIS,South,12,Insulators,140,135
+P203,2022,8,120,Rajasthan,132kV,GIS,North,18,Insulators,124,133
+P204,2024,3,90,Punjab,400kV,GIS,West,18,Cables,96,105
+P205,2023,10,160,Gujarat,132kV,GIS,East,18,Steel Towers,32,34
+P206,2023,10,87,Maharashtra,765kV,AIS,North,18,Transformers,1,1
+P207,2023,8,155,Kerala,220kV,GIS,West,14,Steel Towers,63,65
+P208,2023,9,246,West Bengal,400kV,GIS,North,12,Cables,150,143
+P209,2022,9,194,Rajasthan,220kV,AIS,East,18,Cables,122,123
+P210,2022,4,164,Rajasthan,220kV,GIS,West,18,Insulators,186,180
+P211,2023,8,144,Maharashtra,765kV,AIS,North-East,18,Conductors,230,235
+P212,2024,11,229,Gujarat,400kV,GIS,South,18,Steel Towers,58,62
+P213,2022,2,170,Kerala,765kV,GIS,North-East,14,Conductors,204,222
+P214,2024,10,202,Rajasthan,765kV,GIS,West,18,Insulators,148,155
+P215,2023,1,234,Punjab,765kV,AIS,South,18,Conductors,176,174
+P216,2023,1,193,Rajasthan,400kV,AIS,North-East,18,Cables,157,165
+P217,2023,2,183,Uttar Pradesh,765kV,GIS,North-East,18,Conductors,221,239
+P218,2023,2,218,Odisha,220kV,GIS,North-East,12,Steel Towers,75,74
+P219,2022,10,186,Rajasthan,765kV,GIS,West,18,Cables,169,184
+P220,2022,7,144,Odisha,220kV,GIS,North-East,12,Cables,199,196
+P221,2023,6,242,Uttar Pradesh,220kV,AIS,South,18,Transformers,3,3
+P222,2023,4,85,Gujarat,765kV,GIS,West,18,Cables,119,118
+P223,2022,6,206,Rajasthan,132kV,GIS,East,18,Insulators,112,107
+P224,2024,4,105,West Bengal,400kV,GIS,West,12,Cables,114,118
+P225,2023,6,187,West Bengal,132kV,AIS,North-East,12,Steel Towers,39,37
+P226,2023,5,235,Kerala,400kV,AIS,East,14,Conductors,299,309
+P227,2022,5,240,Tamil Nadu,220kV,GIS,South,14,Transformers,3,3
+P228,2024,7,159,Uttar Pradesh,400kV,AIS,North,18,Cables,121,128
+P229,2024,5,154,Tamil Nadu,220kV,AIS,South,14,Transformers,3,2
+P230,2023,8,232,Tamil Nadu,765kV,AIS,South,14,Transformers,4,4
+P231,2024,2,134,Punjab,400kV,AIS,East,18,Transformers,2,1
+P232,2022,3,128,West Bengal,220kV,AIS,West,12,Conductors,167,168
+P233,2022,5,147,Uttar Pradesh,765kV,GIS,South,18,Conductors,207,204
+P234,2024,8,140,West Bengal,132kV,AIS,North-East,12,Steel Towers,28,30
+P235,2024,11,97,Kerala,220kV,AIS,North,14,Insulators,111,112
+P236,2023,10,161,Maharashtra,132kV,AIS,South,18,Transformers,1,1
+P237,2024,9,184,Odisha,132kV,AIS,North,12,Insulators,178,182
+P238,2022,11,213,Kerala,132kV,AIS,North-East,14,Steel Towers,53,53
+P239,2023,5,121,Kerala,132kV,AIS,North-East,14,Cables,80,80
+P240,2023,4,194,Maharashtra,400kV,GIS,North-East,18,Insulators,242,241
+P241,2024,11,113,Uttar Pradesh,400kV,AIS,North-East,18,Transformers,1,1
+P242,2024,4,136,Uttar Pradesh,400kV,AIS,North-East,18,Insulators,94,92
+P243,2024,1,107,Uttar Pradesh,765kV,GIS,West,18,Transformers,1,1
+P244,2022,10,169,Uttar Pradesh,220kV,AIS,West,18,Insulators,169,166
+P245,2023,9,113,Odisha,765kV,GIS,North,12,Conductors,163,157
+P246,2024,6,195,Punjab,220kV,AIS,East,18,Insulators,247,266
+P247,2022,2,81,Maharashtra,400kV,GIS,North-East,18,Steel Towers,20,19
+P248,2023,9,234,West Bengal,132kV,AIS,West,12,Steel Towers,47,49
+P249,2024,7,169,Rajasthan,400kV,AIS,South,18,Cables,143,152
+P250,2023,5,90,Odisha,132kV,GIS,East,12,Transformers,1,0
+P251,2024,11,132,Uttar Pradesh,220kV,AIS,North-East,18,Conductors,125,128
+P252,2024,6,150,Tamil Nadu,765kV,GIS,West,14,Transformers,3,3
+P253,2024,6,169,Punjab,132kV,AIS,East,18,Cables,81,77
+P254,2024,1,235,Maharashtra,132kV,GIS,West,18,Transformers,4,3
+P255,2023,1,199,Punjab,765kV,GIS,North,18,Conductors,219,233
+P256,2022,4,80,Maharashtra,400kV,AIS,North,18,Steel Towers,17,18
+P257,2022,4,205,Kerala,400kV,AIS,South,14,Steel Towers,77,82
+P258,2023,5,156,Kerala,132kV,AIS,South,14,Cables,112,117
+P259,2022,4,101,Tamil Nadu,765kV,AIS,North-East,14,Transformers,2,2
+P260,2023,3,219,West Bengal,400kV,GIS,North-East,12,Insulators,301,324
+P261,2023,4,126,Punjab,220kV,AIS,East,18,Insulators,103,100
+P262,2023,12,234,Kerala,400kV,AIS,North,14,Conductors,279,304
+P263,2022,3,95,Punjab,400kV,AIS,East,18,Steel Towers,28,29
+P264,2024,10,113,Kerala,400kV,AIS,South,14,Cables,116,118
+P265,2022,8,137,Assam,400kV,AIS,East,12,Cables,177,192
+P266,2023,11,137,Odisha,765kV,AIS,West,12,Cables,127,120
+P267,2024,9,246,Odisha,400kV,AIS,North-East,12,Steel Towers,71,67
+P268,2022,7,231,Tamil Nadu,400kV,AIS,East,14,Cables,175,167
+P269,2023,3,121,Tamil Nadu,220kV,GIS,South,14,Steel Towers,39,37
+P270,2023,4,111,West Bengal,765kV,AIS,North,12,Transformers,1,1
+P271,2022,7,209,Tamil Nadu,400kV,AIS,North-East,14,Transformers,4,4
+P272,2022,9,164,Assam,132kV,AIS,North,12,Cables,87,92
+P273,2023,9,133,Maharashtra,220kV,GIS,West,18,Steel Towers,27,26
+P274,2022,10,215,Uttar Pradesh,132kV,GIS,South,18,Conductors,148,142
+P275,2024,9,112,Assam,400kV,AIS,North,12,Insulators,91,93
+P276,2024,1,183,Maharashtra,220kV,GIS,North,18,Transformers,2,1
+P277,2024,8,177,Maharashtra,765kV,AIS,North,18,Conductors,282,286
+P278,2022,6,139,Kerala,220kV,AIS,South,14,Insulators,92,91
+P279,2024,4,176,Assam,765kV,AIS,North-East,12,Conductors,219,212
+P280,2022,10,119,Rajasthan,220kV,GIS,West,18,Steel Towers,50,54
+P281,2023,12,218,West Bengal,400kV,GIS,North,12,Steel Towers,79,84
+P282,2024,9,84,Punjab,765kV,GIS,North,18,Insulators,128,126
+P283,2024,5,228,Kerala,132kV,AIS,West,14,Steel Towers,73,79
+P284,2023,10,197,Gujarat,132kV,AIS,North-East,18,Steel Towers,57,56
+P285,2023,11,152,Assam,132kV,AIS,East,12,Transformers,1,1
+P286,2022,9,123,Punjab,765kV,AIS,East,18,Conductors,156,161
+P287,2023,1,131,Assam,220kV,GIS,North,12,Cables,122,123
+P288,2022,4,142,Kerala,400kV,AIS,North,14,Steel Towers,64,63
+P289,2024,10,170,Kerala,220kV,GIS,North-East,14,Conductors,118,129
+P290,2024,3,194,Tamil Nadu,132kV,AIS,North,14,Conductors,215,221
+P291,2024,8,100,Kerala,132kV,GIS,North,14,Insulators,52,53
+P292,2022,1,249,Punjab,132kV,GIS,East,18,Transformers,3,3
+P293,2024,4,209,Rajasthan,765kV,GIS,West,18,Transformers,3,2
+P294,2023,2,120,Odisha,220kV,AIS,North-East,12,Insulators,77,80
+P295,2024,8,213,Tamil Nadu,765kV,GIS,East,14,Steel Towers,63,64
+P296,2023,5,234,Gujarat,765kV,AIS,West,18,Cables,193,191
+P297,2024,1,230,Gujarat,400kV,AIS,North-East,18,Transformers,3,3
+P298,2024,8,171,Rajasthan,400kV,GIS,North,18,Steel Towers,50,53
+P299,2024,2,179,Gujarat,400kV,GIS,North,18,Cables,231,237
+P300,2024,6,203,Odisha,132kV,GIS,West,12,Conductors,161,153
+P301,2023,7,194,Rajasthan,765kV,GIS,East,18,Transformers,5,5
+P302,2023,11,246,Odisha,400kV,GIS,East,12,Conductors,196,211
+P303,2023,6,96,Kerala,132kV,GIS,South,14,Conductors,60,58
+P304,2023,10,177,Assam,765kV,GIS,East,12,Conductors,149,160
+P305,2024,5,126,Rajasthan,765kV,GIS,East,18,Conductors,113,120
+P306,2023,11,210,Maharashtra,765kV,GIS,North-East,18,Cables,225,234
+P307,2023,6,92,Maharashtra,132kV,AIS,East,18,Steel Towers,30,28
+P308,2023,8,197,Assam,765kV,AIS,West,12,Transformers,4,4
+P309,2022,8,93,Rajasthan,220kV,AIS,North,18,Cables,83,83
+P310,2024,1,165,West Bengal,765kV,GIS,East,12,Conductors,273,281
+P311,2022,9,245,Uttar Pradesh,765kV,GIS,North,18,Transformers,6,6
+P312,2024,11,80,Rajasthan,765kV,AIS,North-East,18,Transformers,1,1
+P313,2023,7,194,Punjab,765kV,GIS,South,18,Steel Towers,100,97
+P314,2023,4,94,Rajasthan,400kV,AIS,South,18,Insulators,67,66
+P315,2023,5,157,Uttar Pradesh,132kV,AIS,South,18,Steel Towers,49,52
+P316,2023,2,188,Kerala,765kV,AIS,East,14,Conductors,264,256
+P317,2022,12,185,Odisha,765kV,AIS,North-East,12,Steel Towers,68,72
+P318,2024,7,185,Rajasthan,765kV,AIS,West,18,Transformers,3,2
+P319,2022,4,238,Uttar Pradesh,132kV,GIS,South,18,Insulators,246,241
+P320,2024,10,171,Assam,400kV,AIS,East,12,Conductors,157,150
+P321,2022,9,221,Uttar Pradesh,765kV,AIS,West,18,Insulators,170,164
+P322,2024,7,123,Maharashtra,400kV,AIS,East,18,Transformers,1,1
+P323,2023,2,211,Gujarat,132kV,GIS,North-East,18,Steel Towers,37,39
+P324,2024,9,97,Punjab,400kV,GIS,West,18,Insulators,80,84
+P325,2022,5,225,Kerala,132kV,GIS,East,14,Insulators,209,209
+P326,2023,10,182,Maharashtra,220kV,GIS,North,18,Steel Towers,37,37
+P327,2024,6,247,Uttar Pradesh,400kV,GIS,North,18,Conductors,254,276
+P328,2023,4,142,Gujarat,220kV,GIS,North-East,18,Transformers,3,3
+P329,2022,2,112,West Bengal,132kV,AIS,West,12,Transformers,1,1
+P330,2024,3,81,Tamil Nadu,400kV,AIS,East,14,Insulators,110,116
+P331,2024,3,194,Maharashtra,400kV,GIS,South,18,Insulators,120,127
+P332,2022,1,141,Maharashtra,132kV,AIS,North-East,18,Conductors,78,83
+P333,2024,10,165,West Bengal,765kV,AIS,West,12,Steel Towers,59,57
+P334,2024,2,160,Kerala,132kV,AIS,North,14,Insulators,123,123
+P335,2023,3,140,Odisha,400kV,AIS,North-East,12,Conductors,175,177
+P336,2023,12,94,Odisha,400kV,AIS,South,12,Transformers,2,2
+P337,2022,9,205,West Bengal,765kV,AIS,East,12,Steel Towers,114,111
+P338,2022,7,225,Rajasthan,220kV,AIS,West,18,Insulators,278,280
+P339,2023,1,249,Uttar Pradesh,132kV,AIS,East,18,Conductors,176,180
+P340,2024,9,162,Assam,132kV,GIS,East,12,Insulators,113,115
+P341,2023,8,90,Uttar Pradesh,132kV,GIS,West,18,Insulators,73,70
+P342,2022,11,112,West Bengal,132kV,GIS,South,12,Cables,121,115
+P343,2024,9,176,Gujarat,220kV,AIS,East,18,Steel Towers,58,59
+P344,2022,4,162,Tamil Nadu,220kV,AIS,West,14,Cables,217,218
+P345,2022,12,212,Uttar Pradesh,220kV,GIS,North,18,Conductors,284,285
+P346,2024,8,131,Odisha,220kV,AIS,North-East,12,Conductors,83,79
+P347,2024,10,102,Gujarat,400kV,AIS,East,18,Cables,98,94
+P348,2023,10,91,Tamil Nadu,400kV,AIS,East,14,Transformers,1,0
+P349,2024,8,163,Rajasthan,765kV,AIS,North,18,Steel Towers,42,44
+P350,2022,1,128,Uttar Pradesh,400kV,GIS,West,18,Transformers,2,2
+P351,2022,3,243,Maharashtra,132kV,GIS,West,18,Cables,152,150
+P352,2023,1,236,Tamil Nadu,132kV,GIS,North-East,14,Conductors,129,137
+P353,2024,7,140,Odisha,765kV,AIS,North,12,Steel Towers,62,65
+P354,2023,3,197,Gujarat,400kV,GIS,East,18,Steel Towers,66,67
+P355,2022,3,128,Assam,765kV,GIS,West,12,Cables,135,132
+P356,2023,11,150,Tamil Nadu,765kV,AIS,South,14,Cables,237,249
+P357,2022,12,162,Kerala,220kV,GIS,West,14,Transformers,3,3
+P358,2022,6,163,Uttar Pradesh,220kV,AIS,East,18,Steel Towers,64,69
+P359,2022,2,134,Kerala,765kV,GIS,North,14,Insulators,193,192
+P360,2022,9,111,Tamil Nadu,220kV,GIS,West,14,Cables,91,87
+P361,2023,9,116,West Bengal,765kV,GIS,West,12,Insulators,136,136
+P362,2022,12,98,West Bengal,400kV,AIS,North-East,12,Cables,91,96
+P363,2022,3,123,Punjab,220kV,AIS,North,18,Cables,151,155
+P364,2023,6,114,Gujarat,220kV,GIS,North-East,18,Transformers,2,2
+P365,2023,12,215,Gujarat,400kV,AIS,East,18,Steel Towers,46,44
+P366,2022,7,80,Tamil Nadu,132kV,AIS,West,14,Conductors,59,61
+P367,2024,10,206,Assam,400kV,GIS,South,12,Cables,138,150
+P368,2024,4,170,Punjab,400kV,GIS,South,18,Transformers,2,2
+P369,2022,7,96,Maharashtra,400kV,GIS,West,18,Transformers,1,1
+P370,2022,7,137,Uttar Pradesh,132kV,GIS,South,18,Steel Towers,25,24
+P371,2023,3,240,Assam,220kV,AIS,West,12,Insulators,233,242
+P372,2024,11,244,Assam,220kV,GIS,East,12,Conductors,332,329
+P373,2022,11,176,Maharashtra,220kV,AIS,North-East,18,Insulators,160,161
+P374,2023,8,233,Maharashtra,765kV,AIS,West,18,Steel Towers,56,59
+P375,2024,10,81,Maharashtra,765kV,AIS,South,18,Cables,131,142
+P376,2023,3,99,Uttar Pradesh,400kV,AIS,West,18,Transformers,1,1
+P377,2024,1,244,Uttar Pradesh,400kV,GIS,West,18,Cables,230,234
+P378,2024,1,245,Rajasthan,220kV,GIS,East,18,Cables,226,236
+P379,2023,3,186,Assam,400kV,AIS,South,12,Conductors,176,185
+P380,2023,1,151,Kerala,132kV,GIS,North-East,14,Cables,103,107
+P381,2023,1,132,Odisha,132kV,AIS,North-East,12,Insulators,132,139
+P382,2022,4,186,Punjab,132kV,AIS,North,18,Insulators,203,209
+P383,2022,8,137,Odisha,400kV,GIS,East,12,Transformers,2,2
+P384,2024,1,161,West Bengal,765kV,AIS,North-East,12,Cables,163,170
+P385,2023,6,228,Assam,765kV,GIS,East,12,Steel Towers,62,61
+P386,2022,9,214,West Bengal,765kV,AIS,South,12,Insulators,176,172
+P387,2023,1,81,Punjab,400kV,GIS,West,18,Transformers,1,1
+P388,2022,12,247,Assam,400kV,AIS,North-East,12,Insulators,231,236
+P389,2024,10,138,Tamil Nadu,400kV,GIS,West,14,Steel Towers,62,64
+P390,2024,4,98,Punjab,765kV,AIS,South,18,Conductors,90,97
+P391,2022,8,159,Uttar Pradesh,132kV,AIS,North-East,18,Cables,146,149
+P392,2024,1,100,Gujarat,132kV,AIS,North,18,Steel Towers,27,26
+P393,2024,7,148,Maharashtra,400kV,AIS,East,18,Insulators,164,163
+P394,2024,11,205,Rajasthan,400kV,AIS,East,18,Transformers,3,3
+P395,2024,7,236,Punjab,220kV,AIS,West,18,Conductors,252,244
+P396,2024,8,218,Rajasthan,400kV,GIS,North-East,18,Insulators,154,149
+P397,2023,5,250,Kerala,400kV,GIS,East,14,Steel Towers,68,68
+P398,2024,11,192,Maharashtra,220kV,AIS,North-East,18,Transformers,2,1
+P399,2023,3,154,Punjab,132kV,GIS,East,18,Steel Towers,36,38
+P400,2023,12,110,Kerala,400kV,GIS,South,14,Steel Towers,24,23
+P401,2024,4,235,Rajasthan,400kV,AIS,East,18,Conductors,303,300
+P402,2024,7,130,Assam,400kV,GIS,North-East,12,Cables,129,127
+P403,2022,12,219,Maharashtra,220kV,AIS,North,18,Cables,176,187
+P404,2024,11,101,West Bengal,220kV,AIS,West,12,Insulators,131,142
+P405,2022,11,228,Gujarat,765kV,GIS,South,18,Steel Towers,55,56
+P406,2022,6,195,West Bengal,400kV,AIS,North,12,Transformers,2,2
+P407,2024,6,208,Rajasthan,765kV,GIS,North,18,Cables,204,200
+P408,2023,5,141,Uttar Pradesh,132kV,GIS,South,18,Cables,125,128
+P409,2024,5,191,Odisha,765kV,AIS,South,12,Conductors,295,301
+P410,2023,2,206,Maharashtra,400kV,AIS,South,18,Transformers,2,2
+P411,2023,1,170,Rajasthan,765kV,GIS,East,18,Conductors,148,145
+P412,2022,7,220,Maharashtra,132kV,AIS,North-East,18,Conductors,106,116
+P413,2023,6,85,Odisha,400kV,AIS,West,12,Cables,59,59
+P414,2023,6,119,Punjab,400kV,AIS,East,18,Conductors,154,147
+P415,2024,2,163,Tamil Nadu,132kV,GIS,South,14,Insulators,178,173
+P416,2024,2,236,Gujarat,132kV,AIS,South,18,Steel Towers,73,74
+P417,2023,5,241,Assam,132kV,GIS,North-East,12,Steel Towers,43,41
+P418,2023,1,212,Maharashtra,220kV,AIS,North,18,Steel Towers,66,63
+P419,2023,3,212,Punjab,400kV,GIS,East,18,Transformers,4,4
+P420,2023,7,155,Assam,765kV,GIS,South,12,Steel Towers,74,71
+P421,2022,9,155,Gujarat,400kV,GIS,West,18,Steel Towers,36,39
+P422,2023,10,167,Tamil Nadu,765kV,GIS,North,14,Insulators,124,121
+P423,2024,9,168,Gujarat,220kV,GIS,North,18,Insulators,171,174
+P424,2024,12,208,Gujarat,132kV,GIS,East,18,Transformers,3,3
+P425,2023,3,159,West Bengal,765kV,GIS,South,12,Insulators,263,253
+P426,2022,3,232,West Bengal,765kV,GIS,West,12,Steel Towers,103,99
+P427,2024,11,169,Odisha,132kV,GIS,West,12,Cables,145,147
+P428,2024,7,175,Kerala,400kV,GIS,North-East,14,Insulators,131,128
+P429,2022,4,123,Uttar Pradesh,220kV,GIS,North-East,18,Conductors,122,133
+P430,2022,6,122,Odisha,220kV,AIS,North-East,12,Cables,93,92
+P431,2022,2,140,Kerala,132kV,GIS,West,14,Insulators,84,84
+P432,2022,3,135,Tamil Nadu,400kV,GIS,West,14,Conductors,113,111
+P433,2022,12,233,Gujarat,220kV,AIS,South,18,Steel Towers,75,77
+P434,2022,11,222,Kerala,220kV,AIS,East,14,Conductors,235,229
+P435,2023,1,105,Rajasthan,132kV,GIS,East,18,Cables,72,74
+P436,2023,4,151,Odisha,220kV,GIS,North,12,Transformers,1,1
+P437,2023,2,234,Odisha,400kV,GIS,East,12,Conductors,187,200
+P438,2024,1,170,Rajasthan,400kV,GIS,South,18,Conductors,136,140
+P439,2024,7,100,Kerala,220kV,GIS,North,14,Transformers,1,0
+P440,2022,1,90,Punjab,220kV,AIS,West,18,Cables,112,118
+P441,2024,6,224,Assam,132kV,AIS,West,12,Cables,113,123
+P442,2024,2,80,Odisha,220kV,GIS,North-East,12,Transformers,1,1
+P443,2022,4,179,Gujarat,400kV,AIS,West,18,Conductors,176,185
+P444,2023,4,108,West Bengal,765kV,AIS,East,12,Transformers,1,1
+P445,2022,3,178,West Bengal,400kV,GIS,North-East,12,Conductors,243,256
+P446,2023,9,100,Gujarat,132kV,AIS,North,18,Conductors,55,54
+P447,2024,6,82,Punjab,132kV,GIS,East,18,Conductors,90,96
+P448,2022,4,151,Odisha,132kV,AIS,South,12,Transformers,1,1
+P449,2024,5,101,Gujarat,220kV,GIS,South,18,Steel Towers,23,23
+P450,2023,1,203,Tamil Nadu,765kV,AIS,West,14,Insulators,320,307
+P451,2023,2,145,Uttar Pradesh,400kV,AIS,West,18,Conductors,161,164
+P452,2023,1,231,Kerala,400kV,AIS,North-East,14,Cables,257,275
+P453,2024,6,150,Punjab,400kV,AIS,East,18,Cables,183,179
+P454,2024,11,160,Rajasthan,765kV,GIS,North-East,18,Steel Towers,88,87
+P455,2024,4,84,Assam,400kV,AIS,East,12,Conductors,87,92
+P456,2022,1,157,Gujarat,132kV,AIS,North-East,18,Insulators,91,99
+P457,2022,4,97,Odisha,400kV,GIS,South,12,Insulators,101,97
+P458,2024,4,180,Odisha,132kV,AIS,East,12,Steel Towers,55,53
+P459,2024,2,112,West Bengal,765kV,GIS,East,12,Cables,124,132
+P460,2023,2,234,Kerala,765kV,GIS,South,14,Steel Towers,68,65
+P461,2022,5,238,Odisha,400kV,GIS,East,12,Conductors,289,291
+P462,2023,12,173,Gujarat,220kV,AIS,North-East,18,Cables,163,177
+P463,2023,6,233,Assam,220kV,AIS,North-East,12,Transformers,5,5
+P464,2022,2,163,Uttar Pradesh,765kV,AIS,East,18,Insulators,161,171
+P465,2023,2,117,Punjab,400kV,GIS,West,18,Insulators,81,78
+P466,2024,3,193,Maharashtra,400kV,AIS,East,18,Transformers,3,3
+P467,2022,7,248,Gujarat,220kV,AIS,South,18,Transformers,4,4
+P468,2023,11,91,Odisha,400kV,GIS,North-East,12,Conductors,121,117
+P469,2024,9,114,Odisha,765kV,GIS,East,12,Cables,147,143
+P470,2024,9,197,Odisha,132kV,AIS,North,12,Cables,215,212
+P471,2024,6,130,Gujarat,132kV,GIS,South,18,Transformers,1,1
+P472,2023,6,174,Gujarat,220kV,AIS,South,18,Insulators,122,120
+P473,2022,3,210,Uttar Pradesh,132kV,GIS,South,18,Steel Towers,39,39
+P474,2022,11,242,Gujarat,765kV,AIS,North,18,Transformers,4,4
+P475,2022,4,82,Maharashtra,220kV,AIS,South,18,Insulators,106,115
+P476,2022,10,129,Gujarat,132kV,GIS,West,18,Steel Towers,34,35
+P477,2023,5,162,Tamil Nadu,220kV,AIS,South,14,Transformers,3,3
+P478,2022,7,248,Kerala,765kV,GIS,East,14,Steel Towers,84,86
+P479,2024,9,230,Uttar Pradesh,765kV,GIS,North-East,18,Transformers,3,2
+P480,2022,4,169,Tamil Nadu,132kV,AIS,North,14,Conductors,142,143
+P481,2023,4,238,Rajasthan,132kV,AIS,West,18,Cables,238,249
+P482,2022,4,123,Gujarat,220kV,GIS,West,18,Steel Towers,30,31
+P483,2023,6,240,Assam,220kV,AIS,South,12,Steel Towers,63,68
+P484,2024,4,131,Uttar Pradesh,132kV,AIS,South,18,Steel Towers,30,28
+P485,2024,3,217,Odisha,765kV,GIS,South,12,Conductors,200,191
+P486,2023,4,151,Uttar Pradesh,220kV,AIS,West,18,Cables,166,170
+P487,2022,6,245,Maharashtra,132kV,GIS,East,18,Insulators,272,262
+P488,2022,12,176,Odisha,132kV,AIS,North,12,Insulators,148,150
+P489,2023,12,104,Punjab,765kV,AIS,South,18,Steel Towers,40,41
+P490,2022,7,242,Assam,220kV,AIS,East,12,Conductors,241,246
+P491,2024,12,144,West Bengal,220kV,GIS,North-East,12,Insulators,156,160
+P492,2024,6,99,Assam,765kV,GIS,South,12,Insulators,103,102
+P493,2022,8,172,Gujarat,765kV,AIS,East,18,Steel Towers,60,62
+P494,2023,1,227,Maharashtra,765kV,AIS,West,18,Cables,332,337
+P495,2022,11,190,Rajasthan,765kV,AIS,North-East,18,Conductors,215,204
+P496,2024,3,206,Assam,132kV,GIS,North-East,12,Cables,193,191
+P497,2024,5,185,Odisha,132kV,AIS,North-East,12,Cables,191,195
+P498,2023,11,153,Odisha,400kV,GIS,South,12,Steel Towers,30,30
+P499,2022,6,186,Kerala,220kV,AIS,North-East,14,Cables,187,185
+P500,2022,9,125,Uttar Pradesh,765kV,AIS,South,18,Cables,189,191
